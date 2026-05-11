@@ -2,6 +2,12 @@
 
 OBS Browser Source Bundler - A WPF application for managing and displaying widget links in OBS.
 
+## Screenshots
+
+![App Locked](images/Screenshot_1.jpg)
+
+![App Unlocked](images/Screenshot_2.jpg)
+
 ## Features
 
 - **Lock Mode**: Enable stream mode, editing disabled
